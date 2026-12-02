@@ -2,7 +2,11 @@
 
 This is a repo created following pyproject procedure
 
-**Creating Virtual Environment**
 **Setting a Git Repository**
-**Using poetry for the pyproject.toml file**
-**Create .gitignore and .env file**
+**Creating Virtual Environment**
+**.gitignore created by venv**
+**Create pyproject.toml file**
+**use uv pip freeze and create a requirements.txt file**
+
+Before using this repo run:
+pip install -r requirements.txt

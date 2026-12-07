@@ -1,3 +1,6 @@
+import DBC_SIM
+
+
 class ADASimulator:
 
     def __init__(self):
@@ -5,6 +8,7 @@ class ADASimulator:
         self.protocol = 'CAN'
         self.state = 'disconnected'
         self.message_count = 0
+        self.session = 'extended'
 
     def connect(self):
         self.state = "connected"

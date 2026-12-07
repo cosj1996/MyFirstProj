@@ -17,4 +17,4 @@ DIDs = {
         'DXXX': ('VIN', 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX')
 }
 
-#Modify and charge this settinmg will be equivalent to flñash a new version
+#Modify and change this setting will be equivalent to flash a new version

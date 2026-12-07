@@ -3,3 +3,29 @@ name = "MyFirstProj"
 version = "1.0"
 readme = "README.md"
 requires-python = ">=3.14.8"
+
+[tool.ruff]
+# Set the maximum line length (88 matches Black's default)
+line-length = 88
+# Exclude directories from linting and formatting
+exclude = [
+    ".git",
+    "venv",
+]
+
+[tool.ruff.lint]
+# Enable rule categories:
+# E/W = pycodestyle, F = Pyflakes, I = isort, B = flake8-bugbear, UP = pyupgrade
+select = ["E", "W", "F", "I", "B", "UP"]
+# Ignore specific rules (e.g., E501 line-too-long, since the formatter handles it and allow print commands)
+ignore = ["E501", "T201"]
+
+# Ignore specific rules in certain directories (like unused imports in __init__.py or asserts in tests)
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
+"features/steps/*" = ["S101"]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]

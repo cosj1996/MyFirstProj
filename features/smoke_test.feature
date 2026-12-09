@@ -8,4 +8,4 @@ Feature: Smoke Test
     Scenario: Asking for the current Session
         Given ECU is connected on the bench
         When user ask for ECU Current Status "CAN or UDS Interface"
-        Then unit answers "<status>"
+        Then unit answers "session"
